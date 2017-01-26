@@ -1,1 +1,1 @@
-If you would like your brand including in Gopherize.me (perhaps on a T-shirt that the little Gophers can wear), please email mat@codeandthat.com.
+If you would like your company or personal brand including in Gopherize.me (perhaps on a T-shirt that the little Gophers can wear), please email mat@codeandthat.com.
